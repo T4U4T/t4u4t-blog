@@ -14,3 +14,4 @@ Thumbs.db
 
 # Daily news cache
 .daily_news.json
+.previews/
