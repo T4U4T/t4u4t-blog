@@ -2,7 +2,7 @@
 title: "Resiliência perfeita em redes: por que apenas quatro estruturas simples impedem o roteamento sem falhas"
 date: 2026-11-28T14:10:00-03:00
 description: "Investigação científica sobre a prova matemática apresentada no STOC 2026 que identifica os exatamente quatro menores proibidos que bloqueiam a resiliência perfeita em redes de comunicação."
-draft: true
+true: true
 ---
 
 ## Descrição

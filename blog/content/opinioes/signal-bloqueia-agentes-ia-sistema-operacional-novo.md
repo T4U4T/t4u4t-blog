@@ -2,7 +2,7 @@
 title: "Signal bloqueia agentes de IA: quando a privacidade precisa se defender do próprio sistema operacional"
 date: 2026-11-28T14:07:00-03:00
 description: "Análise técnica e política sobre a decisão do Signal de bloquear agentes de IA no iOS e Android, e o que isso revela sobre a erosão da privacidade na camada do sistema operacional."
-draft: true
+true: true
 ---
 
 ## Descrição

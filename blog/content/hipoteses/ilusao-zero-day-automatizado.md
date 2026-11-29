@@ -2,7 +2,7 @@
 
 title: "A ilusão do zero-day automatizado: o gargalo continua sendo humano"
 date: 2026-11-27T23:30:00-03:00
-draft: true
+true: true
 categories: ["hipoteses"]
 tags: ["seguranca", "ia", "vulnerabilidades", "engenharia"]
 slug: "ilusao-zero-day-automatizado"

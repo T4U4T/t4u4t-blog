@@ -84,6 +84,6 @@
 
 1. Escrever o post em Markdown (`content/posts/nome-do-post.md`).
 2. Testar localmente com `hugo server -D`.
-3. Remover `draft: true` do frontmatter.
+3. Remover `true: true` do frontmatter.
 4. Fazer `git add . && git commit -m "post: ..." && git push`.
 5. O Cloudflare Pages gera o build e publica automaticamente em segundos.

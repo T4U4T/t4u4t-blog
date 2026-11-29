@@ -527,8 +527,8 @@ def render_pdf(md_files: list[Path], output_pdf: Path) -> Path:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Gera PDF editorial dos rascunhos do blog T4U4T.")
-    ap.add_argument("files", nargs="+", help="Arquivos .md a incluir no PDF.")
-    ap.add_argument("-o", "--output", help="Caminho do PDF de saída.")
+    ap.add_argument("files", nargs="+", help="Arquivos .md a converter em PDF.")
+    ap.add_argument("-o", "--output", help="Caminho único de saída (combina os arquivos em um só PDF).")
     args = ap.parse_args()
 
     md_files = [Path(f).resolve() for f in args.files]
@@ -538,12 +538,13 @@ def main() -> None:
 
     if args.output:
         out_pdf = Path(args.output).resolve()
+        result = render_pdf(md_files, out_pdf)
+        print(str(result))
     else:
-        stamp = datetime.now().strftime("%Y-%m-%d")
-        out_pdf = PREVIEWS_DIR / f"previa-blog-{stamp}.pdf"
-
-    result = render_pdf(md_files, out_pdf)
-    print(str(result))
+        for md in md_files:
+            out_pdf = PREVIEWS_DIR / f"{md.stem}.pdf"
+            result = render_pdf([md], out_pdf)
+            print(str(result))
 
 
 if __name__ == "__main__":

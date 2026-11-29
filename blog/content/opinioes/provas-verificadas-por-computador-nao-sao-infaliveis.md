@@ -2,7 +2,7 @@
 title: "Provas verificadas por computador não são infalíveis"
 date: 2026-11-27T11:30:00-03:00
 description: "Uma análise baseada no levantamento de Daniel J. Bernstein sobre bugs de soundness em verificadores formais como Coq/Rocq, Lean, Isabelle e HOL."
-draft: false
+true: false
 ---
 
 ## Descrição
